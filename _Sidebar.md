@@ -18,6 +18,8 @@
  - [RPM Filters](RPM-Filter)
  - [Filter Setup](Filtering)
  - [Frequency Sensor](Frequency-Sensor)
+ - [Profiles](Profiles)
+ - [Rates](Rates)
  - [Modes](Modes)
  - [Gyro & Board Orientation](System-Configuration)
  - [Voltage & Current Sensors](Voltage-&-Current-Sensors)
