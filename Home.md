@@ -1,6 +1,6 @@
 ![Rotorflight Logo](https://github.com/rotorflight/rotorflight/blob/master/images/rotorflight.png?raw=true)
 
-# Welcome to the Rotorflight Wiki!
+# Welcome to the Rotorflight 2 Wiki!
 
 Rotorflight is a flight control software suite for single rotor RC helicopters. It is based on Betaflight, with many advanced features added for helicopters. It consists of several components:
 - Rotorflight Firmware: the software that runs on your flight controller.
