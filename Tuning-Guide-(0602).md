@@ -8,7 +8,7 @@ This guide assumes no super low frequency (< 60Hz) global LPF
 ## Roll tuning
 * Tune the roll axis first. Increase the P gain until roll feels solid at stops.  
 * Increase I gain until the helicopter stop significant drifting during long pitch pumps. You would find that the drift may never go away. Therefore, the I gain should be around when diminishing return begins.
-* Finally, tune the Feed Forward (FF) gain using continuous flips. Lower the FF gain until there I windup occurs when stopping after a few continuous flips at max rate, then dial the FF gain back to when it just disappear.
+* Finally, tune the Feed Forward (FF) gain using continuous rolls. Lower the FF gain until there I windup occurs when stopping after a few continuous flips at max rate, then dial the FF gain back to when it just disappear.
 * Usually the roll axis does not require a lot of D-gain because the relatively low inertia. Add D gain if the helicopter oscillates at aileron hard stops.
 
 ## Pitch tuning
