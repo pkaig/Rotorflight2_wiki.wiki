@@ -25,8 +25,8 @@ To fix the slow oscillation, it is time to use a new parameter: I-relax. DECREAS
 * Then, tune the collective feedforward gain by watching the tail during climb up and fast pitch pumps. The helicopter should not rotate CW (tail goes left) right after pitch pump, and it should maintain a relatively good position during climb ups (there might be a little CCW after it starts climbing and slow bounce back at the end, this is normal)  
 * Finally, decrease the cyclic feedforward if CW initial motion is observed when applying cyclic stick inputs, and increase if CCW initial motion is observed.
 
-## Input smoothness
-* During piroflips, one may feel that the cyclic has slight wobbles. Increasing input smoothness in CLI would help with that given the PID loop is tuned well.
+## Rate smoothness
+* During piroflips, one may feel that the cyclic has slight wobbles. Increasing ```rate_smoothness``` in CLI would help with that given the PID loop is tuned well.
 
 ## Other notes
 * The best tuning one could achieve in this version should be stable on the cyclic during stationary flips with a little tail wag. The cyclic should give confidence as it will very accurately follow the command, making flying very low easier. It could have some wobbles at stops of pirouetting pitch pumps. It also could have large wobbles during tick-tock stops.  
