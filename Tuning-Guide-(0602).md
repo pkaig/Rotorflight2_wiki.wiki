@@ -22,7 +22,7 @@ To fix the slow oscillation, it is time to use a new parameter: I-relax. DECREAS
 ## Yaw tuning
 * The yaw tuning is relatively simple. First try to find the maximum P gain on the tail by increasing until fast oscillation and dial back by roughly 20%. Then increase I gain so that it holds position well when hovering, and maintains a good constant rotation speed. D-gain and FF-gain are usually set to zero on tail.  
 * Next, tune the CW and CCW stop gains. Too high may results oscillation during stops, too low may result wandering or slow bounce back during stops.  
-Then, tune the collective feedforward gain by watching the tail during climb up and fast pitch pumps. The helicopter should not rotate CW (tail goes left) right after pitch pump, and it should maintain a relatively good position during climb ups (there might be a little CCW after it starts climbing and slow bounce back at the end, this is normal)  
+* Then, tune the collective feedforward gain by watching the tail during climb up and fast pitch pumps. The helicopter should not rotate CW (tail goes left) right after pitch pump, and it should maintain a relatively good position during climb ups (there might be a little CCW after it starts climbing and slow bounce back at the end, this is normal)  
 * Finally, decrease the cyclic feedforward if CW initial motion is observed when applying cyclic stick inputs, and increase if CCW initial motion is observed.
 
 ## Input smoothness
