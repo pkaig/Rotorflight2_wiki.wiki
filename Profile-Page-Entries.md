@@ -30,6 +30,8 @@
 
 ```Collective Impulse Feedforward Gain``` The pre-compensation due to the sudden change of collective. Ideally it is designed to clean up any tail movement in small pitch pumps, however, the compensation is generally overcompensating. Thus it is suggested to turn it off for now.
 
+## Pitch Settings
+
 ```Collective Feedforward Gain``` The pre-compensation for pitch axis when collective is high. Since there is drag-induced pitching motion (there is more drag on the tail thus the helicopter would want to have nose-up tendency when climbing), increasing this gain would compensate that. High gain push the nose down during climb ups. However, it is also advised to select a relatively low value to be conservative.
 
 ## PID Controller Bandwidth
