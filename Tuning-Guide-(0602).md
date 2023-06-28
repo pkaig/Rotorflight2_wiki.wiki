@@ -26,7 +26,7 @@ To fix the slow oscillation, it is time to use a new parameter: I-relax. DECREAS
 * Finally, decrease the cyclic feedforward if CW initial motion is observed when applying cyclic stick inputs, and increase if CCW initial motion is observed.
 
 ## Rate smoothness
-* During piroflips, one may feel that the cyclic has slight wobbles. Increasing ```rate_smoothness``` in CLI would help with that given the PID loop is tuned well.
+* During piroflips, one may feel that the cyclic has slight wobbles. Increasing ```rates_smoothness``` in CLI would help with that given the PID loop is tuned well.
 
 ## Other notes
 * The best tuning one could achieve in this version should be stable on the cyclic during stationary flips with a little tail wag. The cyclic should give confidence as it will very accurately follow the command, making flying very low easier. It could have some wobbles at stops of pirouetting pitch pumps. It also could have large wobbles during tick-tock stops.  
