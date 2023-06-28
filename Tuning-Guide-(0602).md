@@ -29,6 +29,6 @@ To fix the slow oscillation, it is time to use a new parameter: I-relax. DECREAS
 * During piroflips, one may feel that the cyclic has slight wobbles. Increasing input smoothness in CLI would help with that given the PID loop is tuned well.
 
 ## Other notes
-* The best tuning one could achieve in this version should be stable on the cyclic during stationary flips with a little tail wag. It could have some wobbles at stops of pirouetting pitch pumps. It also could have large wobbles during tick-tock stops.  
+* The best tuning one could achieve in this version should be stable on the cyclic during stationary flips with a little tail wag. The cyclic should give confidence as it will very accurately follow the command, making flying very low easier. It could have some wobbles at stops of pirouetting pitch pumps. It also could have large wobbles during tick-tock stops.  
 * If you feel that the helicopter is "flighting you" or "doesn't want to move" on the cyclic input during tail-down tick-tocks, increase I gain on pitch.
 
