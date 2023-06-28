@@ -27,6 +27,7 @@
 # Tuning
  - [Introduction](Tuning-Introduction)
  - [Initial Tuning](Initial-Tuning)
+ - [Tuning Guide (0602)](Tuning-Guide-(0602))
  - [Adjustments](Adjustments)
  - [LUA scripts](LUA-scripts)
  - [Profiles](Profiles)
